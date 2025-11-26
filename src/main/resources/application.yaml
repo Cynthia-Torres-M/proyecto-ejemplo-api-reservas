@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: proyecto-ejemplo-api-reservas
+
+  datasource:
+    url: jdbc:postgresql://localhost:5400/appointmentsdb
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8080
